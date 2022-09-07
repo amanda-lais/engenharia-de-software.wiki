@@ -5,7 +5,7 @@ Sistema de avaliações (1-5 estrelas) | 6 | Ferramenta de feedback, estado do p
 Descrição detalhada dos produtos (tipo, tamanho, fotos, etc) | 3 | Funcionalidade que disponibiliza na interface uma descrição detalhada do produto | RF | - | Baixo | Alta | Baixo
 Disponibilidade dos produtos (quantidade) | 5 | Descrição da disponibilidade dos produtos e quantidade de vendas | RF | - | Baixo | Médio | Baixo
 Chat suporte (online, telefone, email) | 8 | Maneira do cliente receber auxílio em caso de algum problema ou dificuldade com o produto alugado | RF | (1;2) | Baixo | Alta | Baixo
-Acordo/garantia do produto “quebrar” |   |   |   |   |   |   |  
+Acordo/garantia do produto “quebrar” |   |Garantia sobre estado do produto no momento do aluguel e no seu retorno (idea descontinudada)  |   |   |   |   |  
 Demandas de privacidade (sigilo de endereço)/ Proteção de dados | 2 | Funcionalidade de sigilo, segurança ponta a ponta das transações | RNF | - | Alta | Alta | Alto
 Mais diversidade de opções aluguel (de acessórios, consoles, jogos) | 10 | Mais funcionalidades de vendas para os usuários (mais opções além dos consoles, ou seja, acesso à acessórios) | RF | (1;2) | Alto | Baixa | Alto
 Filtro de buscas para acessórios (jogos, controles) e inscrições | 7 | Facilitar para que o cliente possa encontrar coisas adicionais que deseja alugar | RF | (3;5) | Baixo | Media | Baixo
