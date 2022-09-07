@@ -1,5 +1,3 @@
-# Requisitos
-
 Nome | Número do Requisito | Descrição | Classificação | Dependências (numero dos requisitos) | Esforço | Relevância | Risco
 -- | -- | -- | -- | -- | -- | -- | --
 Segurança nas transações | 1 | Ferramentas  para garantir a segurança e transparência nas transações | RNF | 2 | Alto | Alta | Alta
