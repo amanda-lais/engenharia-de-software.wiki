@@ -31,4 +31,4 @@ Filtro de buscas para acessórios (jogos, controles) e inscrições | 7 | Facili
 Chat suporte (online, telefone, email) | 8 | Maneira do cliente receber auxílio em caso de algum problema ou dificuldade com o produto alugado | RF | (1;2) | Baixo | Alta | Baixo
 Programa de fidelidade (vários alugueis geram mais benefícios) | 9 | Funcionalidade a qual gera benefícios para clientes frequentes e confiáveis (com avalições positivas) | RNF | (1;2;6) | Médio | Alta | Baixo
 Mais diversidade de opções aluguel (de acessórios, consoles, jogos) | 10 | Mais funcionalidades de vendas para os usuários (mais opções além dos consoles, ou seja, acesso à acessórios) | RF | (1;2) | Alto | Baixa | Alto
-Acordo/garantia do produto “quebrar” |   |Garantia sobre estado do produto no momento do aluguel e no seu retorno (idea descontinuada)  |   |   |   |   | 
+Acordo/garantia do produto “quebrar” |   |Garantia sobre estado do produto no momento do aluguel e no seu retorno (ideia descontinuada)  |   |   |   |   | 
