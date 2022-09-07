@@ -1,3 +1,22 @@
+# Requisitos iniciais (individual)
+
+Amanda:
+* Segurança nas transações
+* Sistema de avaliações (1-5 estrelas)
+* Descrição detalhada dos produtos (tipo, tamanho, fotos, etc)
+* Disponibilidade dos produtos (quantidade)
+Augusto:
+* Chat suporte (online, telefone, email)
+* Acordo/garantia do produto “quebrar” –
+* Demandas de privacidade (sigilo de endereço)/ Proteção de dados
+* Mais diversidade de opções aluguel (de acessórios, consoles, jogos)
+Nicolas:
+* Filtro de buscas para acessórios (jogos, controles) e inscrições
+* Linha de contato entre cliente-cliente
+* Programa de fidelidade (vários alugueis geram mais benefícios)
+
+# Requisitos consolidados (coletivo)
+
 Nome | Número do Requisito | Descrição | Classificação | Dependências (numero dos requisitos) | Esforço | Relevância | Risco
 -- | -- | -- | -- | -- | -- | -- | --
 Segurança nas transações | 1 | Ferramentas  para garantir a segurança e transparência nas transações | RNF | 2 | Alto | Alta | Alta
