@@ -8,7 +8,7 @@ Amanda:
 
 Augusto:
 * Chat suporte (online, telefone, email)
-* Acordo/garantia do produto “quebrar” –
+* Acordo/garantia do produto “quebrar”
 * Demandas de privacidade (sigilo de endereço)/ Proteção de dados
 * Mais diversidade de opções aluguel (de acessórios, consoles, jogos)
 
